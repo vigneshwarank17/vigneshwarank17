@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vigneshwaran K | Data Annotation and Image Segmentation Specialist</title>
-<meta name="description" content="Vigneshwaran K is an AI Data Annotation Specialist in Chennai with 2+ years in data annotation: image labeling, image segmentation, video and event annotation, and data quality assurance for AI training data.">
+<title>Vigneshwaran K | AI Data Annotation Specialist, Image &amp; Video Annotation</title>
+<meta name="description" content="Data Annotator in Chennai with 2+ years in image annotation, image segmentation, video and sports data annotation, data validation and quality assurance. CVAT and Label Studio.">
 <meta name="author" content="Vigneshwaran K">
 <meta name="theme-color" content="#0a1020">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Vigneshwaran K | AI Data Annotation Specialist">
-<meta property="og:description" content="Data annotation, image segmentation, image labeling and data quality assurance for AI training data.">
+<meta property="og:description" content="Image segmentation, video and sports data annotation, data labeling and quality review. CVAT, Label Studio, Excel.">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1020'/%3E%3Cpath d='M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6' fill='none' stroke='%2338e1d6' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffc857'/%3E%3C/svg%3E">
@@ -138,6 +138,8 @@ section.alt{background:var(--bg2)}
 /* segmentation views */
 #seg .masks{fill-opacity:.55;transition:fill-opacity .25s}
 #seg[data-view="source"] .masks,#seg[data-view="source"] .names{display:none}
+#seg[data-view="edge"] .names{display:none}
+#seg[data-view="label"] .masks{fill-opacity:.12}
 #seg[data-view="edge"] .masks{fill-opacity:0;stroke-dasharray:7 4}
 
 /* skills */
@@ -209,6 +211,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 @media(max-width:420px){.hero .btns .btn{width:100%}.copy{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.nav,.top,#bg3d{display:none}.rv{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:16px}
+.grid h3{font-size:1.1rem;margin-bottom:8px}.grid p,.dots{color:var(--mu)}
+ul.dots{list-style:disc;padding-left:20px}ul.card.dots{padding-left:42px;columns:2 320px}
+summary{cursor:pointer;font-weight:600;min-height:32px}details p{margin-top:8px}details{align-self:start}
+.brief{margin:18px 0 0;font-size:.93rem}.brief dt{font-weight:600;color:var(--ac);margin-top:10px}.brief dd{margin:0;color:var(--mu)}
+.steps{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.steps button{width:100%;height:100%;min-height:56px;text-align:left;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--solid);color:var(--tx);font:600 .95rem var(--body);cursor:pointer}
+.steps button[aria-pressed="true"]{border-color:var(--ac);background:var(--glow)}
+.pl.hl path,.pl.hl circle{fill:var(--m);fill-opacity:.75}
+@media(max-width:1180px){.burger{display:grid}.menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--solid);border-bottom:1px solid var(--line);padding:10px 20px 16px;max-height:calc(100vh - 70px);overflow:auto}.menu.open{display:flex}.menu a{padding:12px}}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -237,7 +250,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 <header class="nav" id="nav"><div class="wrap">
  <a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 11V5h6M21 5h6v6M27 21v6h-6M11 27H5v-6" fill="none" stroke="#38e1d6" stroke-width="3"/><circle cx="16" cy="16" r="4" fill="#ffc857"/></svg>Vigneshwaran K</a>
  <nav class="menu" id="menu" aria-label="Main">
-  <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#workflow">Workflow</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  <a href="#about">About</a><a href="#services">What I do</a><a href="#work">Projects</a><a href="#knowledge">Knowledge</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#why">Why me</a><a href="#contact">Contact</a>
  </nav>
  <button class="iconbtn" id="theme" type="button" aria-label="Switch to light theme"><svg class="ic"><use href="#i-sun"/></svg></button>
  <button class="iconbtn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="ic"><use href="#i-menu"/></svg></button>
@@ -248,12 +261,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 <canvas id="bg3d" aria-hidden="true"></canvas>
 <div class="wrap">
  <div>
-  <p class="who">Vigneshwaran K<span>AI Data Annotation Specialist</span></p>
-  <h1>Turning complex visual data into accurate, structured intelligence.</h1>
+  <p class="who">Vigneshwaran K<span>AI Data Annotation Specialist | Image Segmentation | Video &amp; Sports Data Annotation</span></p>
+  <h1>Turning visual data into structured, reliable AI training data.</h1>
   <p class="lead">2+ years in data annotation, with hands-on work in image annotation, segmentation, classification, video and event-based annotation. I follow the guidelines, validate my labels and escalate what is unclear.</p>
   <div class="btns">
-   <a class="btn primary" href="#work">Explore My Work</a>
-   <a class="btn" id="resume" href="Vigneshwaran_K_Resume.pdf" download><svg class="ic"><use href="#i-down"/></svg><span>Download Resume</span></a>
+   <a class="btn primary" href="#work">Explore My Projects</a>
+   <a class="btn resume" id="resume" href="Vigneshwaran_K_Resume.pdf" download><svg class="ic"><use href="#i-down"/></svg><span>Download Resume</span></a>
    <a class="btn" href="#contact">Contact me</a>
   </div>
   <p class="status"><i aria-hidden="true"></i>Open to full-time AI data annotation and quality review roles in India</p>
@@ -275,7 +288,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
  <dl class="facts">
   <div><dt>Experience</dt><dd>2+ years</dd></div>
-  <div><dt>Data types</dt><dd>Image, segmentation, video, event</dd></div>
+  <div><dt>Data types</dt><dd>Image, segmentation, video, sports</dd></div>
   <div><dt>Tools</dt><dd>CVAT, Label Studio, Excel</dd></div>
   <div><dt>Based in</dt><dd>Chennai, India</dd></div>
  </dl>
@@ -301,28 +314,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
  </div>
 </div></section>
 
-<section id="experience" class="alt"><div class="wrap">
- <div class="head"><h2>Experience</h2><p>Data annotation and sports data operations, built on a customer-facing start.</p></div>
- <article class="card job-main">
-  <div class="jobhead"><div><h3>Process Executive, Data Annotator &amp; Sports Data Analyst</h3><p>Infosearch Pvt. Ltd., Chennai</p></div><span class="dates">2023 – 2026</span></div>
-  <ul class="duties">
-   <li><svg class="ic"><use href="#i-box"/></svg><div><h4>Image and video labeling</h4><p>Annotated, labeled and classified datasets for AI/ML training.</p></div></li>
-   <li><svg class="ic"><use href="#i-ball"/></svg><div><h4>Sports event annotation</h4><p>American football and cricket events, live and recorded, aligned to the video timeline.</p></div></li>
-   <li><svg class="ic"><use href="#i-check"/></svg><div><h4>Data validation</h4><p>Verified accuracy and integrity, corrected errors and documented quality issues.</p></div></li>
-   <li><svg class="ic"><use href="#i-flag"/></svg><div><h4>Edge-case identification</h4><p>Reviewed unclear samples against guidelines and escalated them.</p></div></li>
-   <li><svg class="ic"><use href="#i-users"/></svg><div><h4>Quality review and calibration</h4><p>Worked with teammates, quality reviewers and data operations teams.</p></div></li>
-   <li><svg class="ic"><use href="#i-clock"/></svg><div><h4>Deadlines at volume</h4><p>Completed work within expected timelines, including large archives and live events.</p></div></li>
-  </ul>
- </article>
- <article class="card job-prev">
-  <div class="jobhead" style="margin-bottom:12px"><div><h3>Customer Support Executive</h3><p>Mistwood Farms Pvt. Ltd., Chennai</p></div><span class="dates">2022 – 2023</span></div>
-  <ul>
-   <li>Communicated with customers by phone and email within SLA targets.</li>
-   <li>Kept CRM records accurate.</li>
-   <li>Escalated root-cause issues for resolution.</li>
-  </ul>
- </article>
-</div></section>
+<section id="services" class="alt"><div class="wrap"><div class="head"><h2>What I do</h2><p>Five areas of hands-on work.</p></div><div class="grid"><article class="card"><h3>Image annotation</h3><ul class="dots"><li>Visual object labeling</li><li>Image classification</li><li>Structured labeling to project guidelines</li></ul></article><article class="card"><h3>Image segmentation</h3><ul class="dots"><li>Separating objects from the background</li><li>Defining boundaries and applying consistent labels</li><li>Reviewing mask alignment</li></ul></article><article class="card"><h3>Video annotation</h3><ul class="dots"><li>Reviewing frames</li><li>Identifying actions and events</li><li>Timestamps and temporal consistency</li></ul></article><article class="card"><h3>Sports data annotation</h3><ul class="dots"><li>American football events</li><li>Cricket ball-by-ball records</li><li>Player actions and timeline alignment</li></ul></article><article class="card"><h3>Quality and validation</h3><ul class="dots"><li>Reviewing completed annotations</li><li>Finding inconsistent labels</li><li>Escalating ambiguous cases</li></ul></article></div></div></section>
 
 <section id="work"><div class="wrap">
  <div class="head"><h2>Project experience</h2><p>Segmentation annotation, plus two sports annotation projects from my time at Infosearch. The diagrams and values are invented illustrations, so no client data is shown.</p></div>
@@ -335,10 +327,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
      <path d="M160 222v-30q4-14 26-18l30-36q6-7 18-7h62q11 0 18 8l28 34 32 8q12 4 12 16v25z" fill="#c25563"/><path d="M226 172l24-29h24v29zM284 143h22q6 0 10 5l19 24h-51z" fill="#bfe3ff"/><circle cx="208" cy="223" r="20" fill="#151b2b"/><circle cx="338" cy="223" r="20" fill="#151b2b"/>
      <circle cx="432" cy="128" r="14" fill="#e0ac86"/><path d="M416 148q16-9 32 0l8 48-12 2-3-24v66h-11v-42h-4v42h-11v-66l-3 24-12-2z" fill="#6d5bd0"/></g>
     <g class="masks" stroke-width="2.5" stroke-linejoin="round">
-     <mask id="behind" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="300"><rect width="500" height="300" fill="#fff"/><path d="M160 222v-30q4-14 26-18l30-36q6-7 18-7h62q11 0 18 8l28 34 32 8q12 4 12 16v25h-28a20 20 0 01-40 0h-90a20 20 0 01-40 0z" fill="#000"/><path d="M425 140A14 14 0 1 1 439 140Q445 142 448 148l8 48-12 2-3-24v66h-11v-42h-4v42h-11v-66l-3 24-12-2 8-48Q419 142 425 140z" fill="#000"/><path d="M70 190h14v10H70z" fill="#000"/></mask><g mask="url(#behind)"><path d="M0 200h500v100H0z" fill="#a594ff" stroke="#a594ff"/></g>
-     <path d="M77 40c34 0 50 26 42 46 24 14 14 58-20 56l-15 10v48H70v-48l-19-10c-34 4-46-38-20-54-8-24 14-48 46-48z" fill="#4ade80" stroke="#4ade80"/>
+     <mask id="behind" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="300"><rect width="500" height="300" fill="#fff"/><path d="M160 222v-30q4-14 26-18l30-36q6-7 18-7h62q11 0 18 8l28 34 32 8q12 4 12 16v25h-28a20 20 0 01-40 0h-90a20 20 0 01-40 0z" fill="#000"/><path d="M425 140A14 14 0 1 1 439 140Q445 142 448 148l8 48-12 2-3-24v66h-11v-42h-4v42h-11v-66l-3 24-12-2 16-48Q419 142 425 140z" fill="#000"/><path d="M70 190h14v10H70z" fill="#000"/></mask><g mask="url(#behind)"><path d="M0 200h500v100H0z" fill="#a594ff" stroke="#a594ff"/></g>
+     <path d="M77 40c34 0 50 26 42 46 24 14 14 58-20 56C95.7 146.6 90.2 149.7 84 151.3V200H70V152.4C62 151.5 54.4 148 51 142c-34 4-46-38-20-54-8-24 14-48 46-48z" fill="#4ade80" stroke="#4ade80"/>
      <path d="M160 222v-30q4-14 26-18l30-36q6-7 18-7h62q11 0 18 8l28 34 32 8q12 4 12 16v25h-28a20 20 0 01-40 0h-90a20 20 0 01-40 0z" fill="#38e1d6" stroke="#38e1d6"/>
-     <path d="M425 140A14 14 0 1 1 439 140Q445 142 448 148l8 48-12 2-3-24v66h-11v-42h-4v42h-11v-66l-3 24-12-2 8-48Q419 142 425 140z" fill="#ffc857" stroke="#ffc857"/>
+     <path d="M425 140A14 14 0 1 1 439 140Q445 142 448 148l8 48-12 2-3-24v66h-11v-42h-4v42h-11v-66l-3 24-12-2 16-48Q419 142 425 140z" fill="#ffc857" stroke="#ffc857"/>
     </g>
     <g font-size="12" font-weight="600" fill="#0a1020" class="names">
      <rect x="55" y="16" width="44" height="19" rx="4" fill="#4ade80"/><text x="63" y="30">tree</text>
@@ -347,16 +339,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
      <rect x="12" y="272" width="44" height="19" rx="4" fill="#a594ff"/><text x="20" y="286">road</text>
     </g>
    </svg></div>
-   <div class="picker" id="segp" role="group" aria-label="Choose segmentation view"><button type="button" data-v="source" aria-pressed="false">Source image</button><button type="button" data-v="mask" aria-pressed="true">Masks</button><button type="button" data-v="edge" aria-pressed="false">Boundaries</button></div>
+   <div class="picker" id="segp" role="group" aria-label="Choose segmentation view"><button type="button" data-v="source" aria-pressed="false">Source image</button><button type="button" data-v="mask" aria-pressed="true">Masks</button><button type="button" data-v="edge" aria-pressed="false">Boundaries</button><button type="button" data-v="label" aria-pressed="false">Labels</button></div>
    <p class="fine">Original illustration showing what segmentation looks like. Not from a project.</p>
+<dl class="record" style="margin-top:12px"><dt>Example output</dt><dd>Illustrative</dd><dt>Labels</dt><dd>car, person, tree, road</dd><dt>Check</dt><dd>Masks follow outlines</dd></dl>
   </div>
   <div class="txt">
    <h3>Segmentation annotation</h3>
    <p class="intro">Marking the exact region an object covers in an image, so a model can learn its shape as well as its presence.</p>
    <h4>What the work calls for</h4>
    <ul><li>Following each object's edge closely.</li><li>Giving every region the right class.</li><li>Keeping boundaries consistent from image to image.</li><li>Reviewing unclear edges against the guideline.</li></ul>
-   <h4>Skills applied</h4>
-   <ul class="chips" style="list-style:none;padding:0"><li>Image segmentation</li><li>Image labeling</li><li>AI training data</li><li>Data quality assurance</li></ul>
+   <dl class="brief"><dt>Objective</dt><dd>Separate each object or region from the scene, so a model learns shape as well as presence.</dd><dt>Data type</dt><dd>Still images</dd><dt>Workflow</dt><dd>Read guideline, trace boundary, assign label, review mask</dd><dt>Key attributes</dt><dd>Class, boundary, visibility or overlap</dd><dt>Quality checks</dt><dd>Edges follow the object; the same object type always gets the same label.</dd></dl>
   </div>
  </article>
 
@@ -380,8 +372,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
    <p>Play moves fast, several actions overlap, and every event has to land on the right moment in the footage.</p>
    <h4>What I did</h4>
    <ul><li>Labeled game events from live and recorded video.</li><li>Analyzed player movement and positioning.</li><li>Aligned each event to the video timeline.</li><li>Reviewed and escalated unclear plays.</li></ul>
-   <h4>Events covered</h4>
-   <ul class="chips" style="list-style:none;padding:0"><li>Passes</li><li>Runs</li><li>Tackles</li><li>Penalties</li><li>Scoring plays</li></ul>
+   <dl class="brief"><dt>Objective</dt><dd>Identify each event and place it on the timeline.</dd><dt>Data type</dt><dd>Live and recorded game video</dd><dt>Workflow</dt><dd>Watch, identify, classify, timestamp, review</dd><dt>Key attributes</dt><dd>Event type, video time, action, outcome, player</dd><dt>Quality checks</dt><dd>Correct event class and timing; unclear plays escalated.</dd></dl>
   </div>
  </article>
 
@@ -404,54 +395,71 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
    <p>Each ball carries several details at once, and in a live match they have to be captured as play continues.</p>
    <h4>What I did</h4>
    <ul><li>Classified delivery types and ball outcomes.</li><li>Recorded fielding positions and player actions.</li><li>Verified data integrity after each session.</li><li>Flagged inconsistencies and documented quality issues.</li></ul>
-   <h4>Captured per ball</h4>
-   <ul class="chips" style="list-style:none;padding:0"><li>Delivery type</li><li>Outcome</li><li>Fielding position</li><li>Player action</li></ul>
+   <dl class="brief"><dt>Objective</dt><dd>One consistent structured record per delivery.</dd><dt>Data type</dt><dd>Live and recorded match video</dd><dt>Workflow</dt><dd>Watch delivery, classify, record, validate</dd><dt>Key attributes</dt><dd>Delivery type, outcome, fielding position, player action</dd><dt>Quality checks</dt><dd>Every ball present, same vocabulary, record matches the footage.</dd></dl>
   </div>
+ </article>
+</div></section>
+
+<section id="knowledge"><div class="wrap"><div class="head"><h2>Annotation knowledge</h2><p>General concepts, explained with illustrative examples. My verified hands-on work is listed under Projects and Experience.</p></div><div class="grid"><details class="card"><summary>What is image annotation?</summary><p>Adding labels to images so a model can learn what is in them. Example: marking a car in a street photo.</p></details><details class="card"><summary>What is image segmentation?</summary><p>Labeling the region an object covers, not just noting that it exists.</p></details><details class="card"><summary>What is image classification?</summary><p>Giving an image a category, such as “indoor” or “outdoor”.</p></details><details class="card"><summary>What is video annotation?</summary><p>Labeling what happens across frames, keeping each label consistent over time.</p></details><details class="card"><summary>What is event-based annotation?</summary><p>Recording that a defined action happened and when, such as a tackle at 01:05.</p></details><details class="card"><summary>Why do guidelines matter?</summary><p>They make different annotators decide the same case the same way.</p></details><details class="card"><summary>Why does data quality matter?</summary><p>Models learn from labels, so wrong labels teach wrong patterns.</p></details><details class="card"><summary>Why do consistent labels matter?</summary><p>“Car” in one file and “vehicle” in another can split one class into two.</p></details><details class="card"><summary>What are edge cases?</summary><p>Samples the guideline does not clearly cover, such as a mostly hidden object. Flag them instead of guessing.</p></details><details class="card"><summary>Why does timestamp accuracy matter?</summary><p>A correct event at the wrong moment points the model to the wrong frames.</p></details></div></div></section>
+
+<section id="quality" class="alt"><div class="wrap"><div class="head"><h2>Annotation quality standards</h2><p>The principles I work to.</p></div><div class="grid"><article class="card"><h3>Guideline compliance</h3><p>Project rules come first, over personal judgment.</p></article><article class="card"><h3>Label consistency</h3><p>The same case gets the same label every time.</p></article><article class="card"><h3>Boundary accuracy</h3><p>Segment edges follow the object closely.</p></article><article class="card"><h3>Correct classification</h3><p>Each object or event gets the right class.</p></article><article class="card"><h3>Timeline consistency</h3><p>Events are placed at the right moment and stay in order.</p></article><article class="card"><h3>Data validation</h3><p>Records are checked for errors and gaps.</p></article><article class="card"><h3>Edge-case identification</h3><p>Unclear samples are flagged and escalated.</p></article><article class="card"><h3>Quality review</h3><p>Completed work is rechecked and corrected.</p></article><article class="card"><h3>Confidentiality</h3><p>Client data is handled privately and never shown here.</p></article></div></div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+ <div class="head"><h2>Experience</h2><p>Data annotation and sports data operations, built on a customer-facing start.</p></div>
+ <article class="card job-main">
+  <div class="jobhead"><div><h3>Process Executive, Data Annotator &amp; Sports Data Analyst</h3><p>Infosearch Pvt. Ltd., Chennai</p></div><span class="dates">2023 – 2026</span></div>
+  <ul class="duties">
+<li><svg class="ic"><use href="#i-box"/></svg><div><h4>Image segmentation</h4><p>Segmentation annotation following object outlines and project requirements.</p></div></li>
+   <li><svg class="ic"><use href="#i-box"/></svg><div><h4>Image and video labeling</h4><p>Annotated, labeled and classified datasets for AI/ML training.</p></div></li>
+   <li><svg class="ic"><use href="#i-ball"/></svg><div><h4>Sports event annotation</h4><p>American football and cricket events, live and recorded, aligned to the video timeline.</p></div></li>
+   <li><svg class="ic"><use href="#i-check"/></svg><div><h4>Data validation</h4><p>Verified accuracy and integrity, corrected errors and documented quality issues.</p></div></li>
+   <li><svg class="ic"><use href="#i-flag"/></svg><div><h4>Edge-case identification</h4><p>Reviewed unclear samples against guidelines and escalated them.</p></div></li>
+   <li><svg class="ic"><use href="#i-users"/></svg><div><h4>Quality review and calibration</h4><p>Worked with teammates, quality reviewers and data operations teams.</p></div></li>
+   <li><svg class="ic"><use href="#i-clock"/></svg><div><h4>Deadlines at volume</h4><p>Completed work within expected timelines, including large archives and live events.</p></div></li>
+  </ul>
+ </article>
+ <article class="card job-prev">
+  <div class="jobhead" style="margin-bottom:12px"><div><h3>Customer Support Executive</h3><p>Mistwood Farms Pvt. Ltd., Chennai</p></div><span class="dates">2022 – 2023</span></div>
+  <ul>
+   <li>Communicated with customers by phone and email within SLA targets.</li>
+   <li>Kept CRM records accurate.</li>
+   <li>Escalated root-cause issues for resolution.</li>
+<li>Built communication, attention to detail and problem-solving habits I now use in annotation.</li>
+  </ul>
  </article>
 </div></section>
 
 <section id="skills" class="alt"><div class="wrap">
  <div class="head"><h2>Skills and expertise</h2></div>
- <div class="skills">
-  <article class="card skill"><svg class="ic"><use href="#i-tool"/></svg><h3>Annotation tools</h3><ul class="chips"><li>CVAT</li><li>Label Studio</li><li>Microsoft Excel</li><li>Segmentation workflows</li><li>Quality review</li></ul></article>
-  <article class="card skill"><svg class="ic"><use href="#i-box"/></svg><h3>Data annotation</h3><ul class="chips"><li>Image annotation</li><li>Image segmentation</li><li>Segmentation annotation</li><li>Image labeling</li><li>Video annotation</li><li>Event annotation</li><li>Data labeling</li><li>Content classification</li></ul></article>
-  <article class="card skill"><svg class="ic"><use href="#i-check"/></svg><h3>Quality and validation</h3><ul class="chips"><li>Data validation</li><li>Data quality assurance</li><li>Edge-case review</li><li>Guideline adherence</li></ul></article>
-  <article class="card skill"><svg class="ic"><use href="#i-ball"/></svg><h3>Sports data operations</h3><ul class="chips"><li>American football events</li><li>Cricket ball-by-ball</li><li>Live and archived video</li><li>Timeline alignment</li></ul></article>
-  <article class="card skill"><svg class="ic"><use href="#i-users"/></svg><h3>Professional competencies</h3><ul class="chips"><li>Team collaboration</li><li>Time management</li><li>Confidential data handling</li><li>Customer communication</li><li>Tamil and English</li></ul></article>
- </div>
-</div></section>
+ <div class="grid"><article class="card"><h3>Annotation</h3><ul class="chips"><li>Image annotation</li><li>Image segmentation</li><li>Video annotation</li><li>Event-based annotation</li><li>Sports data annotation</li><li>Data classification</li></ul></article><article class="card"><h3>Quality</h3><ul class="chips"><li>Data validation</li><li>Quality assurance</li><li>Annotation guidelines</li><li>Timeline alignment</li><li>Edge-case review</li></ul></article><article class="card"><h3>Tools</h3><ul class="chips"><li>CVAT</li><li>Label Studio</li><li>Microsoft Excel</li><li>Web-based annotation platforms</li><li>CRM systems</li></ul></article><article class="card"><h3>Working style</h3><ul class="chips"><li>Team collaboration</li><li>Time management</li><li>Confidential data handling</li><li>Tamil and English</li></ul></article></div></div></section>
 
 <section id="workflow"><div class="wrap">
  <div class="head"><h2>How I work</h2><p>The same six steps keep quality steady when volume goes up.</p></div>
 </div>
-<div class="wrap"><ol class="flow" style="list-style:none;margin:0;padding-top:0;padding-bottom:0">
- <li><h4>Understand guidelines</h4><p>Learn the rules and calibration standards first.</p></li>
- <li><h4>Review source data</h4><p>Check the images, video or event feed before labeling.</p></li>
- <li><h4>Annotate and classify</h4><p>Boxes, segments, classes or events, applied consistently.</p></li>
- <li><h4>Validate and review</h4><p>Verify accuracy and correct errors.</p></li>
- <li><h4>Escalate edge cases</h4><p>Flag and document what the guideline does not settle.</p></li>
- <li><h4>Check and deliver</h4><p>Final quality pass, delivered on time and kept confidential.</p></li>
-</ol></div></section>
+<div class="wrap"><ol class="steps"><li><button type="button" aria-pressed="false" data-d="Learn the rules and calibration standards first.">1. Understand guidelines</button></li><li><button type="button" aria-pressed="false" data-d="Check the images or video before labeling.">2. Review source data</button></li><li><button type="button" aria-pressed="false" data-d="Find the objects, actions or events to label.">3. Identify</button></li><li><button type="button" aria-pressed="false" data-d="Apply segments, classes or event labels.">4. Annotate</button></li><li><button type="button" aria-pressed="false" data-d="Check labels for accuracy and consistency.">5. Validate</button></li><li><button type="button" aria-pressed="false" data-d="Review and fix any issues found.">6. Correct</button></li><li><button type="button" aria-pressed="false" data-d="Raise what the guideline does not settle.">7. Escalate</button></li><li><button type="button" aria-pressed="false" data-d="Complete on time and keep data confidential.">8. Deliver</button></li></ol><p class="card" id="stepd" aria-live="polite">Learn the rules and calibration standards first.</p></div></section>
 
 <section id="education" class="alt"><div class="wrap">
  <h2>Education</h2>
  <article class="card edu"><svg class="ic"><use href="#i-cap"/></svg><div><h3>B.E. Electronics &amp; Communication Engineering</h3><p>AAA College of Engineering and Technology</p><p>2017 – 2021</p></div></article>
 </div></section>
 
+<section id="why" class="alt"><div class="wrap"><div class="head"><h2>Why hire me?</h2><p>What I bring to an annotation team.</p></div><ul class="card dots"><li>2+ years of practical data annotation experience</li><li>Image, segmentation, video and event annotation</li><li>Sports data annotation: American football and cricket</li><li>Familiar with CVAT and Label Studio</li><li>Strong focus on guidelines, detail and consistency</li><li>Data validation and quality review experience</li><li>Willing to learn new tools and project requirements</li><li>Engineering background in Electronics &amp; Communication</li></ul></div></section>
+
 <section id="contact"><div class="wrap">
  <div class="contact">
   <div>
-   <h2>Hiring for data annotation or quality?</h2>
-   <p>I am open to AI data annotation, data operations, data quality and related roles in India. I would be glad to hear about yours.</p>
+   <h2>Let’s build better AI training data together.</h2>
+   <p>I am open to AI data annotation, data operations, data quality and related roles in India. Recruiters, AI companies and annotation teams are welcome to get in touch.</p>
    <div class="btns">
     <a class="btn primary" href="mailto:kvigneshwaran178@gmail.com?subject=Opportunity%20for%20Vigneshwaran%20K"><svg class="ic"><use href="#i-mail"/></svg>Email Me</a>
     <a class="btn" href="tel:+916380700169"><svg class="ic"><use href="#i-phone"/></svg>Call Me</a>
+<a class="btn resume" href="Vigneshwaran_K_Resume.pdf" download><span>Download Resume</span></a>
    </div>
   </div>
   <ul class="details">
    <li><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:kvigneshwaran178@gmail.com">kvigneshwaran178@gmail.com</a><button type="button" class="copy" data-copy="kvigneshwaran178@gmail.com">Copy</button></li>
    <li><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+916380700169">+91 63807 00169</a><button type="button" class="copy" data-copy="+916380700169">Copy</button></li>
-   <li><svg class="ic"><use href="#i-pin"/></svg><span>Triplicane, Chennai, Tamil Nadu, India</span></li>
+   <li><svg class="ic"><use href="#i-pin"/></svg><span>Chennai, Tamil Nadu, India</span></li>
   </ul>
  </div>
 </div></section>
@@ -497,15 +505,16 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 /* reveal */
 if(!still&&'IntersectionObserver' in window){
  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px'});
- $$('.head,.about>*,.job-main,.job-prev,.case,.skill,.flow li,.edu,.contact').forEach(function(e){e.classList.add('rv');io.observe(e)});
+ $$('.head,.about>*,.job-main,.job-prev,.case,.skill,.grid>*,.steps,.edu,.contact').forEach(function(e){e.classList.add('rv');io.observe(e)});
 }
 
 /* resume: if the PDF has not been uploaded next to this page, offer to request it instead */
-var res=$('#resume');
-if(location.protocol.indexOf('http')===0&&window.fetch){
+$$('.resume').forEach(function(res){
+ if(location.protocol.indexOf('http')!==0||!window.fetch)return;
  var fail=function(){res.href='mailto:kvigneshwaran178@gmail.com?subject=Resume%20request';res.removeAttribute('download');res.querySelector('span').textContent='Request Resume'};
- fetch(res.getAttribute('href'),{method:'HEAD'}).then(function(r){if(!r.ok||/text\/html/.test(r.headers.get('content-type')||''))fail()}).catch(function(){});
-}
+ fetch(res.getAttribute('href'),{method:'HEAD'}).then(function(r){if(!r.ok||/text\/html/.test(r.headers.get('content-type')||''))fail()}).catch(fail);
+});
+$$('.steps button').forEach(function(b){b.addEventListener('click',function(){$$('.steps button').forEach(function(o){o.setAttribute('aria-pressed',o===b)});$('#stepd').textContent=b.dataset.d})});
 
 /* copy */
 $$('.copy').forEach(function(b){b.addEventListener('click',function(){
@@ -531,9 +540,10 @@ var pg=$('#players'),nodes=base.map(function(p){
 var tl=$('#timeline'),idx=0,timer=null,paused=still;
 function show(i){
  idx=i;var ev=events[i];
- nodes.forEach(function(g,k){g.style.transform='translate('+ev.p[k][0]+'px,'+ev.p[k][1]+'px)';var old=g.querySelector('.ann');if(old)g.removeChild(old)});
+ nodes.forEach(function(g,k){g.style.transform='translate('+ev.p[k][0]+'px,'+ev.p[k][1]+'px)';var old=g.querySelector('.ann');if(old)g.removeChild(old);g.classList.remove('hl')});
  ev.box.forEach(function(b,k){
   var g=el('g',{'class':'ann draw'},nodes[b[0]]),col=k?'#38e1d6':'#ffc857';
+  nodes[b[0]].classList.add('hl');nodes[b[0]].style.setProperty('--m',col);
   el('rect',{'class':'bx',x:-22,y:-27,width:44,height:52,rx:3,stroke:col},g);
   var x=ev.p[b[0]][0],w=b[1].length*7.2+14;
   tag(g,x+w-22>550?22-w:-22,k?27:-47,b[1],col);
@@ -562,8 +572,9 @@ var foot=[
  {n:'Penalty',path:'M225 170L188 210',at:[206,190],t:'01:31',a:'Flag on the play',o:'Sent for rule check'},
  {n:'Scoring play',path:'M270 80L475 150',at:[475,150],t:'02:18',a:'Carrier reaches end zone',o:'Touchdown'}
 ];
-picker($('#fbp'),foot,function(e){return e.n},function(e){
+picker($('#fbp'),foot,function(e){return e.t+' '+e.n},function(e){
  var g=$('#fbo');g.textContent='';
+ $$('#fb circle').filter(function(c){return !c.closest('#fbo')}).forEach(function(c,i){var cx=+c.getAttribute('cx'),cy=+c.getAttribute('cy');el('rect',{x:cx-11,y:cy-11,width:22,height:22,fill:'none',stroke:'#ffc857'},g);el('text',{x:cx-9,y:cy+22,'font-size':10,fill:'#fff'},g).textContent=(i<4?'A':'B')+(i%4+1)});
  el('path',{d:e.path,fill:'none',stroke:'#ffc857','stroke-width':3,'stroke-dasharray':'8 6'},g);
  var a=el('g',{'class':'draw'},g),x=e.at[0],y=e.at[1];
  el('rect',{'class':'bx',x:x-20,y:y-20,width:40,height:40,rx:3,stroke:'#38e1d6'},a);
@@ -578,7 +589,7 @@ var balls=[
  {d:'Leg-spin',o:'6 runs',f:'Long-on',a:'Lofted shot',to:[170,16]},
  {d:'Yorker',o:'Wicket',f:'Stumps',a:'Bowled',to:[250,120]}
 ];
-picker($('#crp'),balls,function(b,i){return 'Ball '+(i+1)},function(b){
+picker($('#crp'),balls,function(b,i){return 'Ball '+(i+1)+': '+b.o},function(b){
  var g=$('#cro');g.textContent='';
  el('path',{d:'M254 220L246 125',stroke:'#fff','stroke-width':2,'stroke-dasharray':'3 5',fill:'none'},g);
  if(b.o!=='Wicket')el('path',{d:'M250 125L'+b.to[0]+' '+b.to[1],stroke:'#ffc857','stroke-width':3,fill:'none','class':'bx'},g);
